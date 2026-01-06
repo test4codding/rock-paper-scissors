@@ -5,9 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body style="background-color: black;">
+<body>
+    <h1 class="title">Rock Paper Scissors</h1>
+    <div class="container">
+        <div class="feedback">Make your choice. 👀</div>
+        <div class="rps-buttons">
+            <div><button class="rock" value="rock"> ✊ </button>
+                <p><span>Rock</span></p>
+            </div>
+            <div><button class="paper" value="paper"> ✋ </button>
+                <p><span>Paper</span></p>
+            </div>
+            <div><button class="scissors" value="scissors"> ✌️ </button>
+                <p><span>Scissors</span></p>
+            </div>
+        </div>
+        <div class="scores">
+            <div class="player-score">Player: 0</div>
+            <div class="computer-score">Computer: 0</div>
+        </div>
+        <button class="restart-btn">Restart</button>
+    </div>
+    </div>
     <script src="./script.js"></script>
 </body>
 
